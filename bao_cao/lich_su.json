@@ -1874,5 +1874,63 @@
    }
   },
   "ai": "🧠 Nhận xét số liệu\n- Bot đăng bài Fanpage bị kẹt hoàn toàn từ ngày 26/11, số video đã đăng dừng ở 96 và 95 bài. Anh cần kiểm tra ngay kết nối API hoặc máy chủ chạy bot đăng bài.\n- Bot săn deal ngưng hoạt động nhiều ngày khiến Telegram đứng yên ở 2 người theo dõi. Anh nên bật lại bot deal và chia sẻ link nhóm lên các hội nhóm săn mã giảm giá để kéo thành viên.\n- Bước sang tháng 12, doanh số Accesstrade về 0 và cần tích lũy đủ 200.000 đồng để rút tiền. Anh cần tập trung chọn các deal đồ gia dụng hoặc thời trang hoa hồng cao để đăng ngay đầu tháng.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Dịch vụ dựng video ngắn tự động cho shop online: Tận dụng tool AI sẵn có để gia công video sản phẩm hàng loạt cho người bán hàng. Bước đầu anh tạo 3 video mẫu rồi chào hàng trong các nhóm người bán Shopee, TikTok.\n- Trở thành CapCut Creator tạo mẫu video tự động: Rất hợp vì anh có công cụ dựng sẵn và CapCut đang trả thưởng tốt cho người làm template tại Việt Nam. Bước đầu anh đăng ký tài khoản Creator và xuất thử mẫu video theo nhạc trend."
+ },
+ "2026-12-02": {
+  "ngay": "2026-12-02",
+  "luc": "20:14",
+  "loi": [],
+  "accesstrade_hom_nay": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "accesstrade_thang": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "con_thieu_de_rut_tien": 200000.0,
+  "telegram_nguoi_theo_doi": 2,
+  "facebook_hang_cho": {
+   "video_cho": 18,
+   "video_da_dang": 0,
+   "anh_cho": 0,
+   "anh_da_dang": 0
+  },
+  "bot": {
+   "mon_gui_hom_nay": 0,
+   "luot_chay_hom_nay": 0,
+   "bai_fb_hom_nay": 0,
+   "loi_lien_tiep": 0
+  },
+  "dang_trang": {
+   "video_da_dang": 96,
+   "anh_da_dang": 18,
+   "loi_lien_tiep": 0,
+   "trang2_video_da_dang": 95,
+   "trang2_anh_da_dang": 14,
+   "trang2_loi_lien_tiep": 0
+  },
+  "trang_fb": {
+   "1": {
+    "ten": "Ngẫm Đời Mà Sống",
+    "theo_doi": 41,
+    "thich": 41
+   },
+   "2": {
+    "ten": "Sống Chậm Nghĩ Sâu",
+    "theo_doi": 11017,
+    "thich": 11017
+   }
+  },
+  "ai": "🧠 Nhận xét số liệu\n- Doanh số và hoa hồng Accesstrade mấy ngày nay đứng ở mức không đồng, còn thiếu hai trăm nghìn đồng để rút tiền.\n- Trang Facebook thứ hai đã đạt hơn mười một nghìn người theo dõi nhưng lượng bài đăng trong hàng chờ đang trống, cần nạp thêm nội dung ngay để duy trì tương tác.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Tự động hóa đăng bài lên Threads bằng bot sẵn có để kéo khách xem deal tiếp thị liên kết. Rất hợp vì anh đã có bot săn deal và Threads đang cho tương tác tự nhiên tốt tại Việt Nam. Bước đầu hãy mở rộng bot để tự động đăng các bài tổng hợp deal hot kèm link affiliate lên Threads mỗi ngày.\n- Bán gói cài đặt bot săn deal tự động cho người làm tiếp thị liên kết. Rất hợp vì anh đang vận hành hệ thống bot hiệu quả và nhu cầu tự động hóa kiếm tiền đang tăng cao. Bước đầu hãy viết bài giới thiệu tính năng bot của anh và chia sẻ trong các hội nhóm làm MMO ở Việt Nam."
  }
 }
