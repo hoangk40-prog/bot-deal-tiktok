@@ -2164,5 +2164,63 @@
    }
   },
   "ai": "🧠 Nhận xét số liệu\n- Doanh thu Accesstrade tiếp tục đứng ở mức 0 đồng từ đầu tháng 12 và hệ thống bot hoàn toàn không chạy, anh cần kiểm tra ngay lập tức các lỗi ngầm để bot hoạt động trở lại.\n- Lượng bài đăng trên hai trang Facebook bị chững lại hoàn toàn do bot đăng bài không chạy, lượng video chờ sẵn trong kho vẫn giữ nguyên 18 video không đổi.\n- Kênh Sống Chậm Nghĩ Sâu duy trì ổn định hơn 11 nghìn người theo dõi nhưng chưa được tận dụng để kéo tương tác qua các kênh khác.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Tự động chuyển deal từ bot thành video ngắn đăng Facebook Reels, rất hợp vì anh sẵn tool AI làm video và có nguồn deal TikTok Shop. Bước đầu anh hãy nối dữ liệu bot quét deal vào tool AI để xuất thử 3 video sản phẩm đăng Reels.\n- Xây dựng nhóm Zalo chuyên săn deal du lịch bằng bot tự động, rất hợp vì anh đã có sẵn hệ thống quét mã giảm giá. Bước đầu anh hãy cài bot lọc thêm các deal vé máy bay và phòng khách sạn giá rẻ để kéo khách từ trang Facebook lớn vào nhóm."
+ },
+ "2026-12-08": {
+  "ngay": "2026-12-08",
+  "luc": "11:34",
+  "loi": [],
+  "accesstrade_hom_nay": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "accesstrade_thang": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "con_thieu_de_rut_tien": 200000.0,
+  "telegram_nguoi_theo_doi": 2,
+  "facebook_hang_cho": {
+   "video_cho": 18,
+   "video_da_dang": 0,
+   "anh_cho": 0,
+   "anh_da_dang": 0
+  },
+  "bot": {
+   "mon_gui_hom_nay": 0,
+   "luot_chay_hom_nay": 0,
+   "bai_fb_hom_nay": 0,
+   "loi_lien_tiep": 0
+  },
+  "dang_trang": {
+   "video_da_dang": 96,
+   "anh_da_dang": 18,
+   "loi_lien_tiep": 0,
+   "trang2_video_da_dang": 95,
+   "trang2_anh_da_dang": 14,
+   "trang2_loi_lien_tiep": 0
+  },
+  "trang_fb": {
+   "1": {
+    "ten": "Ngẫm Đời Mà Sống",
+    "theo_doi": 41,
+    "thich": 41
+   },
+   "2": {
+    "ten": "Sống Chậm Nghĩ Sâu",
+    "theo_doi": 11017,
+    "thich": 11017
+   }
+  },
+  "ai": "🧠 Nhận xét số liệu\n- Doanh số và đơn hàng AccessTrade hôm nay vẫn bằng không, số liệu 7 ngày qua cho thấy hệ thống chưa tạo ra hoa hồng mới, điểm nghẽn nằm ở khâu chuyển đổi từ bot săn deal sang người mua thực tế.\n- Trang Facebook Sống Chậm Nghĩ Sâu đã có hơn 11 nghìn lượt theo dõi nhưng chưa thấy bài đăng mới nào trong tuần qua, cần kích hoạt ngay nguồn nội dung để tận dụng tệp khán giả này.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Tự động hóa video deal TikTok Shop đăng Facebook Reels, rất hợp vì anh sẵn bot săn deal và tool AI làm video. Bước đầu anh hãy nối dữ liệu bot quét deal vào tool AI để xuất thử 3 video sản phẩm đăng Reels mỗi ngày.\n- Bán gói tool làm video AI kể chuyện thương hiệu cho chủ shop, rất hợp vì anh đã rành công nghệ dựng video tự động. Bước đầu anh hãy tạo một video mẫu đăng chào hàng vào các nhóm bán hàng online để tìm khách thuê bao tháng."
  }
 }
