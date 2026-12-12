@@ -2396,5 +2396,63 @@
    }
   },
   "ai": "🧠 Nhận xét số liệu\n- Bot săn deal lại ngưng chạy trong hôm nay sau khi vừa hoạt động ngày 10/12, anh cần kiểm tra và khởi động lại lịch hẹn giờ tự động ngay.\n- Trang Sống Chậm Nghĩ Sâu đứng yên ở 11.017 lượt theo dõi và chưa xuất được bài nào dù sẵn 18 video chờ, cần duyệt đăng gấp để giữ tương tác.\n- Kênh Telegram giậm chân ở 2 thành viên và 0 đồng Accesstrade, anh nên chủ động rải link bot săn deal vào các nhóm săn mã giảm giá để tìm người dùng đầu tiên.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Dựng kênh YouTube Shorts kể chuyện bí ẩn Nhật Hàn bằng tool AI sẵn có. Rất hợp vì anh thạo tool tạo video và đã định hướng kênh câu chuyện thị trường này. Bước đầu anh hãy xuất 3 video ngắn dưới 60 giây đăng thử nghiệm để kiếm lượt xem tự nhiên.\n- Dịch vụ tạo video trích dẫn động lực tự động cho các chủ trang Facebook. Rất hợp vì anh sẵn tool làm video và có minh chứng thành công từ trang 11 nghìn theo dõi. Bước đầu anh hãy làm 1 video mẫu đăng chào hàng trên các nhóm MMO."
+ },
+ "2026-12-12": {
+  "ngay": "2026-12-12",
+  "luc": "14:48",
+  "loi": [],
+  "accesstrade_hom_nay": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "accesstrade_thang": {
+   "don": 0,
+   "doanh_so": 0.0,
+   "hoa_hong": 0.0,
+   "cho_duyet": 0,
+   "da_duyet": 0,
+   "huy": 0,
+   "san": {}
+  },
+  "con_thieu_de_rut_tien": 200000.0,
+  "telegram_nguoi_theo_doi": 2,
+  "facebook_hang_cho": {
+   "video_cho": 18,
+   "video_da_dang": 0,
+   "anh_cho": 0,
+   "anh_da_dang": 0
+  },
+  "bot": {
+   "mon_gui_hom_nay": 2,
+   "luot_chay_hom_nay": 1,
+   "bai_fb_hom_nay": 1,
+   "loi_lien_tiep": 0
+  },
+  "dang_trang": {
+   "video_da_dang": 96,
+   "anh_da_dang": 18,
+   "loi_lien_tiep": 0,
+   "trang2_video_da_dang": 95,
+   "trang2_anh_da_dang": 14,
+   "trang2_loi_lien_tiep": 0
+  },
+  "trang_fb": {
+   "1": {
+    "ten": "Ngẫm Đời Mà Sống",
+    "theo_doi": 41,
+    "thich": 41
+   },
+   "2": {
+    "ten": "Sống Chậm Nghĩ Sâu",
+    "theo_doi": 11017,
+    "thich": 11017
+   }
+  },
+  "ai": "🧠 Nhận xét số liệu\n- Hàng chờ 18 video Facebook bị kẹt suốt tuần qua và số bài đã đăng không đổi, cho thấy luồng tự động đăng bài đang bị lỗi. Anh cần kiểm tra lại lịch chạy ngầm để kích hoạt đăng tiếp 18 video đang tồn đọng.\n- Bot deal có gửi 2 sản phẩm hôm nay nhưng hoa hồng vẫn là 0 đồng vì Telegram chỉ có đúng 2 người theo dõi. Anh nên chia sẻ lời mời tham gia nhóm săn deal lên trang 11 nghìn người theo dõi để kéo lượng người xem thật.\n\n💡 Cách kiếm tiền / xu hướng mới\n- Cho thuê bot săn deal tự động gửi tin nhắn cho các quản trị viên nhóm mua sắm. Rất hợp vì bot của anh đã chạy mượt và các nhóm cộng đồng luôn cần tin ưu đãi mỗi ngày. Bước đầu anh hãy gửi tin nhắn mời vài chủ nhóm Telegram, Zalo dùng thử miễn phí 3 ngày.\n- Tiếp thị khóa học phát triển bản thân hoặc sách nói trên trang Sống Chậm Nghĩ Sâu. Lượng hơn 11 nghìn người theo dõi trang này rất thích nội dung chiêm nghiệm, chữa lành. Bước đầu anh hãy lấy một đường dẫn chiến dịch khóa học trên Accesstrade để đăng bài giới thiệu."
  }
 }
